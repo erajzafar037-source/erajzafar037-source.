@@ -1,4 +1,11 @@
-# erajzafar037-source.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erajzafar037-source/erajzafar037-source/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/erajzafar037-source/erajzafar037-source/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 Experienced in designing, deploying, and scaling production-grade AI systems with a focus on high availability, fault tolerance, and operational efficiency.
 <!--
 GitHub profile README
