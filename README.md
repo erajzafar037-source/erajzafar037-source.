@@ -1,11 +1,3 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erajzafar037-source/erajzafar037-source/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/erajzafar037-source/erajzafar037-source/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
 Experienced in designing, deploying, and scaling production-grade AI systems with a focus on high availability, fault tolerance, and operational efficiency.
 <!--
 GitHub profile README
@@ -53,9 +45,10 @@ MLOps / Cloud / DevOps	MLflow, Docker, Kubernetes, Terraform, AWS, GitHub Action
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</div>Featured projects
-1. Cloud AI Serverless AWS — Enterprise LLM/RAG + MLOps Platform
-View repository →
+</div> CURRENT PROJECTS
+
+1.                      Cloud AI Serverless AWS — Enterprise LLM/RAG + MLOps Platform
+
 
 A cloud-oriented reference architecture for enterprise retrieval-augmented generation, evaluation, and AI workload delivery on AWS.
 - LLM/RAG: Amazon Bedrock Knowledge Bases, retrieval and answer generation, citations, and versioned prompts.
