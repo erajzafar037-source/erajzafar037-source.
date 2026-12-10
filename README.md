@@ -45,36 +45,10 @@ MLOps / Cloud / DevOps	MLflow, Docker, Kubernetes, Terraform, AWS, GitHub Action
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</div> CURRENT PROJECTS
-
-1.                      Cloud AI Serverless AWS — Enterprise LLM/RAG + MLOps Platform
+</div> 
 
 
-A cloud-oriented reference architecture for enterprise retrieval-augmented generation, evaluation, and AI workload delivery on AWS.
-- LLM/RAG: Amazon Bedrock Knowledge Bases, retrieval and answer generation, citations, and versioned prompts.
-- Event-driven ingestion: S3 events, EventBridge, SQS, and Lambda ingestion workflow.
-- MLOps: evaluation dataset, scoring workflow, MLflow experiment logging, and benchmark scripts.
-- Cloud engineering: API Gateway, IAM, CloudWatch, Terraform, and GitHub Actions CI.
-- Engineering note: includes a local mock mode and an AWS deployment path; live deployment and performance figures should only be claimed after running them in an AWS environment.
-Stack: Python · FastAPI · Amazon Bedrock · AWS Lambda · S3 · EventBridge · SQS · Redis · MLflow · Terraform
-2. Enterprise AI RAG System — Industrial Project
-View repository →
 
-A production-oriented RAG reference implementation that demonstrates document ingestion, semantic retrieval, API serving, evaluation, and operational visibility.
-- PDF ingestion with page-aware chunking and Sentence Transformers embeddings.
-- FAISS semantic search with a NumPy similarity-search fallback.
-- FastAPI endpoints for document upload, grounded question answering, and streamed responses.
-- Redis response caching, Prometheus metrics, and an offline evaluation harness.
-- Docker Compose and Kubernetes manifests with health probes and horizontal pod autoscaling configuration.
-Stack: Python · FastAPI · Sentence Transformers · FAISS · OpenAI API · Redis · Prometheus · Docker · Kubernetes
-
-Engineering note: the current vector index is in-memory and the repository documents security and persistence work still needed before multi-tenant or sensitive-data use.
-What I'm developing next
-- Reliable RAG evaluation: retrieval quality, groundedness, answer relevance, and regression testing.
-- Enterprise retrieval: persistent vector storage, metadata filtering, and scalable ingestion pipelines.
-- Secure AI services: authentication, authorization, rate limits, and API gateway controls.
-- MLOps and observability: repeatable model/prompt evaluation, metrics, tracing, and deployment automation.
-Education
 MSc, Software Engineering — University of Hertfordshire, United Kingdom
 Let's connect
 I'm happy to connect about applied AI, LLM/RAG engineering, Python backend systems, MLOps, and cloud-native software.
@@ -84,7 +58,7 @@ I'm happy to connect about applied AI, LLM/RAG engineering, Python backend syste
 <div align="center">
   <sub>Focused on useful engineering, transparent project claims, and continuous improvement.</sub>
 </div> 
-## 🚀 Featured Projects
+ 🚀 Featured Projects
 
 ### ☁️ Cloud AI Serverless AWS: Enterprise LLM/RAG + MLOps Platform
 
